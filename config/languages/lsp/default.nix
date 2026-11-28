@@ -52,6 +52,7 @@ in {
               ];
             };
           };
+          jsonls.enable = true;
           lua_ls.enable = true;
           nixd.enable = true;
           pylsp = {
@@ -68,7 +69,9 @@ in {
             };
           };
           sqls.enable = true;
+          taplo.enable = true;
           terraformls.enable = true;
+          yamlls.enable = true;
           zls.enable = false;
         };
       };

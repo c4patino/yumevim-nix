@@ -16,10 +16,13 @@
         "java"
         "javascript"
         "javascriptreact"
+        "json"
         "nix"
         "tex"
+        "toml"
         "typescript"
         "typescriptreact"
+        "yaml"
       ];
       callback.__raw = ''
         function()

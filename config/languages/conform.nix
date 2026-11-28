@@ -56,10 +56,13 @@ in {
           java = mkFormatList ["google-java-format"];
           javascript = mkFormatList ["prettierd" "prettier"];
           javascriptreact = mkFormatList ["prettierd" "prettier"];
+          json = mkFormatList ["prettierd" "prettier"];
           lua = mkFormatList ["stylua"];
+          markdown = mkFormatList ["prettierd" "prettier"];
           nix = mkFormatList ["alejandra"];
           typescript = mkFormatList ["prettierd" "prettier"];
           typescriptreact = mkFormatList ["prettierd" "prettier"];
+          yaml = mkFormatList ["prettierd" "prettier"];
         };
 
         formatters = {
