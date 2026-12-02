@@ -33,10 +33,18 @@
       '';
     }
     {
-      event = ["BufEnter" "BufWinEnter"];
+      event = "BufWinEnter";
       callback.__raw = ''
         function()
-          vim.defer_fn(function() vim.cmd("silent! normal! zx") end, 100)
+          local win = vim.api.nvim_get_current_win();
+          local scratch = vim.bo.buftype ~= "" or not vim.bo.buflisted or vim.api.nvim_win_get_config(win).relative ~= "";
+          if scratch or not vim.wo.foldenable then return end
+
+          vim.defer_fn(function()
+            if vim.api.nvim_get_current_win() == win then
+              vim.cmd("silent! normal! zx")
+            end
+          end, 100)
         end
       '';
     }
