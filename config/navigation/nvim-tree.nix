@@ -43,9 +43,9 @@ in {
 
         filters = {
           custom = [
-            "^\\.git"
-            "^\\.devenv"
-            "^\\.direnv"
+            "^\\.git$"
+            "^\\.devenv$"
+            "^\\.direnv$"
             "__pycache__"
           ];
           exclude = [];
